@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🥋 Neovim-Fu: Geleceğin Yolu
 
 ![Vim Fu Hero Banner](_assets/hero_banner.png)
